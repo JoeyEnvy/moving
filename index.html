@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | MOVING</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #333;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            background-color: #444;
+            width: 100%;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            font-size: 1.5rem;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 1rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #f39c12;
+        }
+        section {
+            max-width: 1024px;
+            width: 100%;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        .services-intro {
+            background-image: url('https://images.unsplash.com/photo-1551024601-bec78aea704b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&q=80&w=1080');
+            background-size: cover;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            flex-direction: column;
+            text-shadow: 1px 1px 3px #000;
+            animation: fadeIn 2s;
+        }
+        .services-intro h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .services-intro p {
+            font-size: 1.2rem;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .service-item {
+            background: #444;
+            padding: 2rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        .service-item:hover {
+            transform: translateY(-5px);
+        }
+        @media (max-width: 768px) {
+            .services-intro h2 {
+                font-size: 2rem;
+            }
+            .services-intro p {
+                font-size: 1rem;
+            }
+        }
+        @media (max-width: 480px) {
+            nav,
+            footer {
+                flex-direction: column;
+            }
+            nav a {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MOVING</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+            <a href="#">FAQ</a>
+        </nav>
+    </header>
+    <section class="services-intro">
+        <h2>Our Services</h2>
+        <p>Explore the exceptional services we offer at MOVING.</p>
+    </section>
+    <section>
+        <div class="service-item">
+            <h3><i class="fas fa-utensils"></i> Dining Experience</h3>
+            <p>Enjoy our unique dining experience, blending taste with atmosphere.</p>
+        </div>
+        <div class="service-item">
+            <h3><i class="fas fa-glass-cheers"></i> Wine Tasting Events</h3>
+            <p>Join our exclusive wine tasting events guided by our expert sommelier.</p>
+        </div>
+        <div class="service-item">
+            <h3><i class="fas fa-catering"></i> Catering Services</h3>
+            <p>Let us cater your special events with customized menus and services.</p>
+        </div>
+        <div class="service-item">
+            <h3><i class="fas fa-birthday-cake"></i> Special Occasions</h3>
+            <p>Celebrate your special moments with personalized arrangements at MOVING.</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2023 MOVING. All Rights Reserved.</p>
+        <div>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
